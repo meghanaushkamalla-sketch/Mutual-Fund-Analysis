@@ -1,0 +1,7 @@
+mkdir data
+mkdir data\raw
+mkdir data\processed
+mkdir notebooks
+mkdir sql
+mkdir dashboard
+mkdir reports
